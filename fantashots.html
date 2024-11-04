@@ -1,0 +1,303 @@
+<!-- Christopher Johnson -->
+<!-- Lab 8 -->
+<!-- Images on this page are Phototgraphs taken by me -->
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+    rel="stylesheet" 
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" 
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-black.css">
+  <link rel="stylesheet" href="main.css">
+  <title>FantaShots</title>
+</head>
+<body>
+  <!-- replaced original navbar with BS5 navbar -->
+  <nav class="navbar fixed-top navbar-expand-lg bg-body-tertiary shadow-sm">
+    <div class="container-fluid">
+      <!-- logo for non-collapsed navbar -->
+      <a 
+        class="logo d-none d-md-block navbar-brand bg-secondary-subtle border border-2 border-warning-subtle rounded-pill px-5" 
+        href="#">
+        C.M.Johnson
+      </a>
+      <!-- logo for non-collapsed navbar -->
+      <button 
+        class="navbar-toggler" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#navbarNav" 
+        aria-controls="navbarNav" 
+        aria-expanded="false" 
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- logo for collapsed navbar -->
+      <a 
+        class="d-none d-sm-block d-md-none navbar-brand bg-secondary-subtle border border-2 border-warning-subtle rounded-pill px-5" 
+        href="#">
+        C.M.Johnson
+      </a>
+      <!-- logo for collapsed navbar -->
+      <div 
+        class="collapse navbar-collapse" 
+        id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Home</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- replaced original navbar with BS5 navbar -->
+
+  <!-- FanataShots Home -->
+  <div id="home" class="content vh-100 container">
+    <h1 class="welcome-title text-warning">Welcome to FantaShots</h1>
+    <h2 class="welcome-subtitle">Horror & Anime Convention Cosplay Photography</h2>
+    <div class="container collage"> 
+      <div id='homeCarousel' class="carousel slide"  data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active text-bg-warning" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1" class="text-bg-warning" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2" class="text-bg-warning" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="3" class="text-bg-warning" aria-label="Slide 4"></button>
+          <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="4" class="text-bg-warning" aria-label="Slide 5"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="d-flex">
+              <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-5" class="position-relative carousel-image-tall w-100 flex-grow-1">
+                <img src="images/cosplayers_5.png" alt="">
+                <div class="position-absolute top-0 start-0 p-2">Days of the Dead ATL 2017</div>
+              </div>
+              <div class="flex-grow-1 w-100 d-none d-md-block">
+                <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-7" class="position-relative carousel-image-wide">
+                  <img src="images/cosplayers_7.png" alt="">
+                  <div class="position-absolute top-0 start-0 p-2">Days of the Dead ATL 2017</div>
+                </div>
+                <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-3"  class="position-relative carousel-image-wide">
+                  <img src="images/cosplayers_3.png" alt="">
+                  <div class="position-absolute top-0 start-0 p-2">Days of the Dead ATL 2017</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="d-flex">
+              <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-2" class="position-relative carousel-image-tall w-100 flex-grow-1">
+                <img src="images/cosplayers_2.png" alt="">
+                <div class="position-absolute top-0 start-0 p-2">Days of the Dead ATL 2017</div>
+              </div>
+              <div class="flex-grow-1 w-100 d-none d-md-block">
+                <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-1" class="position-relative carousel-image-wide">
+                  <img src="images/cosplayers_1.png" alt="">
+                  <div class="position-absolute top-0 start-0 p-2">Days of the Dead ATL 2017</div>
+                </div>
+                <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-9" class="position-relative carousel-image-wide">
+                  <img src="images/cosplayers_9.png" alt="">
+                  <div class="position-absolute top-0 start-0 p-2">Middle Georgia Anime Convention 2017</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="d-flex">
+              <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-4" class="position-relative carousel-image-tall w-100 flex-grow-1">
+                <img src="images/cosplayers_4.png" alt="">
+                <div class="position-absolute top-0 start-0 p-2">Middle Georgia Anime Convention 2017</div>
+              </div>
+              <div class="flex-grow-1 w-100 d-none d-md-block">
+                <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-8" class="position-relative carousel-image-wide">
+                  <img src="images/cosplayers_8.png" alt="">
+                  <div class="position-absolute top-0 start-0 p-2">Days of the Dead ATL 2017</div>
+                </div>
+                <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-11" class="position-relative carousel-image-wide">
+                  <img src="images/cosplayers_11.png" alt="">
+                  <div class="position-absolute top-0 start-0 p-2">Middle Georgia Anime Convention 2017</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="d-flex">
+              <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-6" class="position-relative carousel-image-tall w-100 flex-grow-1">
+                <img src="images/cosplayers_6.png" alt="">
+                <div class="position-absolute top-0 start-0 p-2">Days of the Dead ATL 2017</div>
+              </div>
+              <div class="flex-grow-1 w-100 d-none d-md-block">
+                <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-10" class="position-relative carousel-image-wide">
+                  <img src="images/cosplayers_10.png" alt="">
+                  <div class="position-absolute top-0 start-0 p-2">Middle Georgia Anime Convention 2017</div>
+                </div>
+                <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-12" class="position-relative carousel-image-wide">
+                  <img src="images/cosplayers_12.png" alt="">
+                  <div class="position-absolute top-0 start-0 p-2">Middle Georgia Anime Convention 2017</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="d-flex">
+              <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-13" class="position-relative carousel-image-tall w-100 flex-grow-1">
+                <img src="images/cosplayers_13.png" alt="">
+                <div class="position-absolute top-0 start-0 p-2">Days of the Dead ATL 2018</div>
+              </div>
+              <div class="flex-grow-1 w-100 d-none d-md-block">
+                <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-14" class="position-relative carousel-image-wide">
+                  <img src="images/cosplayers_14.png" alt="">
+                  <div class="position-absolute top-0 start-0 p-2">Days of the Dead ATL 2018</div>
+                </div>
+                <div role="button" data-bs-toggle="modal" data-bs-target="#cosplay-modal-15" class="position-relative carousel-image-wide">
+                  <img src="images/cosplayers_15.png" alt="">
+                  <div class="position-absolute top-0 start-0 p-2">Days of the Dead ATL 2018</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visibility-hidden"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visibility-hidden"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- FanataShots Home -->
+
+  <!-- FanataShots About -->
+  <div id="about">
+    <h1 class="welcome-title text-warning">About Me</h1>
+    <div class="about-container container-xl d-flex">
+      <div class="about-image w-100">
+        <img src="images/about_image.jpg" alt="taking time from behind the camera with a couple of lovely vampires at DOTD 2016">
+      </div>
+      <div class="w-100 d-flex flex-column justify-content-center">
+        <div>
+          <h3 class="about-section-title text-warning">Who I am</h3>
+          <p class="about-section">I am an avid photographer who loves doing candid and cosplay photography. I love capturing the essence of a subject, when people are being their true selves, and finding the beauty in even the most grotesque of arts. I can regularly be found and Horror and Anime Conventions, parusing the merchandise, camera in hand, hoping to find some of the greatest Cosplays in the area.</p>
+        </div>
+        <div>
+          <h3 class="about-section-title text-warning">Mission</h3>
+          <p class="about-section">My Mission, to put my subjects in the best possible light and environment, and provide top quality photographs that accentuate the subject's creativity and personailty. </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- FanataShots About -->
+
+  <!-- FanataShots Contact -->
+  <div id='contact' class="content vh-100 container-xl">
+    <h1 class="welcome-title text-warning">Contact Me</h1>
+    <p class="about-section">
+      Please fill out this small form to get in touch with me about what conventions I may be attending or do talk to me about booking a private shoot. I'll bring the camera, you bring your creativity.
+    </p>
+    <div>
+      <div class="mb-3">
+        <label for="yourEmail" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="yourEmail" placeholder="name@email.com">
+      </div>
+      <div class="mb-3">
+        <label for="yourMessage" class="form-label">Message</label>
+        <textarea class="form-control" id="yourMessage" rows="3"></textarea>
+      </div>
+      <button type="submit" class="btn btn-warning">Submit</button>
+    </div>
+  </div>
+  <!-- Modals-->
+  <div id="cosplay-modal-1" class="modal fade">
+    <div class="modal-dialog modal-lg">
+      <img class="modal-image" src="images/cosplayers_1.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-2" class="modal fade">
+    <div class="modal-dialog">
+      <img class="modal-image" src="images/cosplayers_2.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-3" class="modal fade">
+    <div class="modal-dialog modal-lg">
+      <img class="modal-image" src="images/cosplayers_3.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-4" class="modal fade">
+    <div class="modal-dialog">
+      <img class="modal-image" src="images/cosplayers_4.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-5" class="modal fade">
+    <div class="modal-dialog">
+      <img class="modal-image" src="images/cosplayers_5.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-6" class="modal fade">
+    <div class="modal-dialog">
+      <img class="modal-image" src="images/cosplayers_6.png" alt="">
+    </div>    
+  </div>
+  <div id="cosplay-modal-7" class="modal fade">
+    <div class="modal-dialog modal-lg">
+      <img class="modal-image" src="images/cosplayers_7.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-8" class="modal fade">
+    <div class="modal-dialog">
+      <img class="modal-image" src="images/cosplayers_8.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-9" class="modal fade">
+    <div class="modal-dialog modal-lg">
+      <img class="modal-image" src="images/cosplayers_9.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-10" class="modal fade">
+    <div class="modal-dialog">
+      <img class="modal-image" src="images/cosplayers_10.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-11" class="modal fade">
+    <div class="modal-dialog modal-lg">
+      <img class="modal-image" src="images/cosplayers_11.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-12" class="modal fade">
+    <div class="modal-dialog modal-lg">
+      <img class="modal-image" src="images/cosplayers_12.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-13" class="modal fade">
+    <div class="modal-dialog">
+      <img class="modal-image" src="images/cosplayers_13.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-14" class="modal fade">
+    <div class="modal-dialog modal-lg">
+      <img class="modal-image" src="images/cosplayers_14.png" alt="">
+    </div>
+  </div>
+  <div id="cosplay-modal-15" class="modal fade">
+    <div class="modal-dialog modal-lg">
+      <img class="modal-image" src="images/cosplayers_15.png" alt="">
+    </div>
+  </div>
+  <!-- Modals-->
+  <!-- FanataShots Contact -->
+  <script 
+    src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" 
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" 
+    crossorigin="anonymous"></script>
+  <script 
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" 
+    crossorigin="anonymous"></script>
+</body>
+</html>

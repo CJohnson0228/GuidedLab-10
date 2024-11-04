@@ -1,0 +1,402 @@
+<!-- Moved all pages to one html file except the custom websites -->
+<!-- this way I could make the page transitions seamless and add animations -->
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+    rel="stylesheet" 
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" 
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-black.css">
+  <link rel="stylesheet" href="main.css">
+  <title>C.M. Johnson</title>
+</head>
+<!-- set Home as default on page load -->
+<body onload="openPage()">
+  <!-- Background Video -->
+  <div class="background-video">
+    <video autoplay muted loop>
+      <source src="videos/spells.mp4" type="video/mp4">
+      Your Browser doesnt support the video tag.
+    </video>
+  </div>
+  <!-- Background Video -->
+  <!-- Navbar -->
+  <nav id="navbar" class="navbar fixed-top navbar-expand-lg bg-body-tertiary shadow-sm">
+    <div class="container-fluid">
+      <!-- logo for non-collapsed navbar -->
+      <a 
+        class="logo d-none d-md-block navbar-brand bg-secondary-subtle border border-2 border-warning-subtle rounded-pill px-5" 
+        href="#">
+        C.M.Johnson
+      </a>
+      <!-- logo for non-collapsed navbar -->
+      <button 
+        class="navbar-toggler" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#navbarNav" 
+        aria-controls="navbarNav" 
+        aria-expanded="false" 
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- logo for collapsed navbar -->
+      <a 
+        class="d-none d-sm-block d-md-none navbar-brand bg-secondary-subtle border border-2 border-warning-subtle rounded-pill px-5" 
+        href="#">
+        C.M.Johnson
+      </a>
+      <!-- logo for collapsed navbar -->
+      <div 
+        class="collapse navbar-collapse" 
+        id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a id='tab-home' class="nav-link" aria-current="page" href="#" onclick="showPage('home')">Home</a>
+          </li>
+          <li class="nav-item">
+            <a id='tab-about' class="nav-link" aria-current="page" href="#" onclick="showPage('about')">About</a>
+          </li>
+          <li class="nav-item">
+            <a id='tab-resume' class="nav-link" aria-current="page" href="#" onclick="showPage('resume')">Resume</a>
+          </li>
+          <li class="nav-item">
+            <a id='tab-interests' class="nav-link" aria-current="page" href="#" onclick="showPage('interests')">Interests</a>
+          </li>
+          <li class="nav-item">
+            <a id='tab-donate' class="nav-link" aria-current="page" href="#" onclick="showPage('donate')">Donate</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button"  data-bs-toggle="dropdown" aria-expanded="false">
+              Websites
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="fantashots.html">FantaShots</a></li>
+              <li><a class="dropdown-item" href="dnd4me.html">Dungeons & Dragons Basics</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Navbar -->
+  <main id="main">
+  <!-- Content -->
+    <!-- Home -->
+    <div id="home" class="page d-none">
+      <div class="w3-container w3-row page-top-margin section">
+        <div class="w3-col m8 s12 w3-mobile">
+          <div class="w3-container">
+            <div class="w3-card-4 w3-black w3-padding w3-border w3-round-large w3-border-dark-grey">
+              <h2 class="text-warning">Welcome to My Page</h2>
+              <p> I'm a front-end web developer passionate about creating visually stunning and user-friendly websites and web apps. My journey in web development began with a curiosity for design and technology. I love transforming ideas into interactive digital experiences. With a strong foundation in Basic, that I developed on a Commodore 64 when I was a teenager, and progressing to HTML, CSS, and JavaScript, I bring concepts to life.</p>
+            </div>
+          </div>
+        </div>
+        <div class="w3-col m4 s12 w3-mobile">
+          <div class="w3-container">
+            <div class="w3-card-4 w3-black w3-padding w3-border w3-round-large w3-border-dark-grey">
+              <h2 class="text-warning">What I Do</h2>
+              <ul class="w3-ul">
+                <li>Front-End Development</li>
+                <li>Software Development</li>
+                <li>React Development</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w3-container w3-row section page-bottom-margin">
+        <div class="w3-col l3 m6 s12 w3-mobile">
+          <div class="w3-card-4 w3-margin w3-grey w3-border w3-round-large w3-border-dark-grey">
+            <img class="image" src="images/tabletop.png" alt="three friends playing a Tabletop Game">
+            <div class="w3-padding w3-center">
+              <div>Fig.1 - Tabletop Gaming</div>
+              <div>Arcane Arsenal</div>
+            </div>
+          </div>
+        </div>
+        <div class="w3-col l3 m6 s12 w3-mobile">
+          <div class="w3-card-4 w3-margin w3-grey w3-border w3-round-large w3-border-dark-grey">
+            <img class="image"  src="images/gamer.png" alt="elf at a computer">
+            <div class="w3-padding w3-center">
+              <div>Fig.2 - Technology Assisted Experience</div>
+              <div>Arcane Arsenal</div>
+            </div>
+          </div>
+        </div>
+        <div class="w3-col l3 m6 s12 w3-mobile">
+          <div class="w3-card-4 w3-margin w3-grey w3-border w3-round-large w3-border-dark-grey">
+            <img class="image"  src="images/gamemaster.png" alt="game master planning a campaign">
+            <div class="w3-padding w3-center">
+              <div>Fig.3 - Game Master Tools</div>
+              <div>Storyteller's Watchtower</div>
+            </div>
+          </div>
+        </div>
+        <div class="w3-col l3 m6 s12 w3-mobile">
+          <div class="w3-card-4 w3-margin w3-grey w3-border w3-round-large w3-border-dark-grey">
+            <img class="image"  src="images/ledger.png" alt="dwarf working on a ledger">
+            <div class="w3-padding w3-center">
+              <div>Fig.4 - Expense Tracker App</div>
+              <div>Papa's Ledger</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Home -->
+    <!-- About -->
+    <div id="about" class="w3-container page-bottom-margin page-top-margin d-none section page">
+      <h1 class="w3-text-amber">About Me</h1>
+      <div class="w3-card-4 w3-black w3-padding w3-margin-bottom w3-border w3-round-large w3-border-dark-grey section">
+        <h2 class="w3-text-grey">My Background</h2>
+        <p>Becoming a self-taught React developer has been quite a journey. It all started with curiosity for all things computers. I wrote my first program at the age of 12, and my first video game at the age of 13, on a Commodore 64 using the Basic programming language. As an adult, my interest in web development drove me to dive into online resources, tutorials, and documentation . Each new concept opened up a world of possibilities.</p>
+      </div>
+      <div class="w3-card-4 w3-black w3-padding w3-margin-bottom w3-border w3-round-large w3-border-dark-grey section">
+        <h2 class="w3-text-grey">My Experience</h2>
+        <p>My pursuit of web development has been an incredible journey. I started with very little knowledge of modern coding. But my passion for web development pushed me to learn. Building from my previous knowledge in Basic, I began with HTML, CSS, and vanilla Javascript, before moving on to learn React, MongoDB, Express, and Node. I have now been developing web apps in my free time for the better part of 4 years, still learning new modules, frameworks, and practices</p>
+      </div>
+      <div class="w3-card-4 w3-black w3-padding w3-margin-bottom w3-border w3-round-large w3-border-dark-grey section">
+        <h2 class="w3-text-grey">My Projects</h2>
+        <ul class="projects-list">
+          <li>Arcane Arsenal</li>
+          <li>Papa's Ledger</li>
+          <li>Storyteller's Watchtower</li>
+        </ul>
+      </div>
+      <div class="w3-card-4 w3-black w3-padding w3-border w3-round-large w3-border-dark-grey page-bottom-margin section">
+        <h2 class="w3-text-grey">Social Media</h2>
+        <div class="social-media">
+          <a href="https://www.facebook.com" class="social-button w3-tooltip" aria-label="facebook">
+            <img src="images/icons8-facebook-48.png" alt="facebook">
+            <span>Facebook</span>
+            <span class="w3-text social-tooltip w3-amber w3-animate-opacity w3-round-xxlarge">https://www.facebook.com</span>
+          </a>
+          <a href="https://www.linkedin.com" class="social-button w3-tooltip" aria-label="linkedin">
+            <img src="images/icons8-linkedin-48.png" alt="linkedin">
+            <span>LinkedIn</span>
+            <span class="w3-text social-tooltip w3-amber w3-animate-opacity w3-round-xxlarge">https://www.linkedin.com</span>
+          </a>
+          <a href="https://www.upwork.com" class="social-button w3-tooltip" aria-label="upwork">
+            <img src="images/icons8-upwork-48.png" alt="upwork">
+            <span>UpWork</span>
+            <span class="w3-text social-tooltip w3-amber w3-animate-opacity w3-round-xxlarge">https://www.upwork.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- About -->
+    <!-- Resume -->
+    <div id="resume" class="w3-container page-top-margin page-bottom-margin d-none page">
+      <div class="w3-container w3-row w3-black w3-border w3-round-large w3-border-dark-grey section">
+        <div class="w3-section w3-col l12 m12 s12 w3-center">
+          <h2 class="w3-text-amber w3-center">Christopher M. Johnson</h2>
+          <p class="w3-center w3-margin-none">1701-D Imaginary Ln.</p>
+          <p class="w3-center">Bonaire, GA 31005</p>
+          <p class="w3-center">(555)867-5309</p>
+          <p class="w3-center">c.meyer.johnson0228@outlook.com</p>
+        </div>
+        <div class="w3-section w3-col l12 m12 s12 w3-center">
+          <h3 class="w3-text-amber">Education</h3>
+          <table class="w3-table w3-bordered">
+            <thead>
+              <tr class="w3-border-dark-grey">
+                <th class="w3-text-grey w3-border-dark-grey">Major</th>
+                <th class="w3-text-grey w3-border-dark-grey">Institution</th>
+                <th class="w3-text-grey w3-border-dark-grey w3-right-align">Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="w3-border-dark-grey">
+                <td>Engineering</td>
+                <td>Florida Coastal Community College</td>
+                <td class="w3-right-align">1994-1995</td>
+              </tr>
+              <tr class="w3-border-dark-grey">
+                <td>Information Technology</td>
+                <td>American Intercontinental University</td>
+                <td class="w3-right-align">1999-2000</td>
+              </tr>
+              <tr class="w3-border-dark-grey">
+                <td>Criminal Justice</td>
+                <td>American Intercontinental University</td>
+                <td class="w3-right-align">2001-2002</td>
+              </tr>
+              <tr class="w3-border-dark-grey">
+                <td>Accounting</td>
+                <td>University of Arizona Global Campus</td>
+                <td class="w3-right-align">2008-2012</td>
+              </tr>
+              <tr class="w3-border-dark-grey">
+                <td>Information Technology</td>
+                <td>Middle Georgia State University</td>
+                <td class="w3-right-align">2024-Present</td>
+              </tr>
+            </tbody>
+          </table>
+          <br>
+        </div>
+        <div class="w3-section w3-col l12 m12 s12 w3-center">
+          <h3 class="w3-text-amber">Experience</h3>
+          <table class="w3-table w3-bordered">
+            <thead>
+              <tr class="w3-border-dark-grey">
+                <th class="w3-text-grey w3-border-dark-grey">Employer</th>
+                <th class="w3-text-grey w3-border-dark-grey">Job Title</th>
+                <th class="w3-text-grey w3-border-dark-grey w3-right-align">Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="w3-border-dark-grey">
+                <td>United States Navy</td>
+                <td>Missile Technician</td>
+                <td class="w3-right-align">1995-2005</td>
+              </tr>
+              <tr class="w3-border-dark-grey">
+                <td>General Electric</td>
+                <td>Technical Director</td>
+                <td class="w3-right-align">2006-2007</td>
+              </tr>
+              <tr class="w3-border-dark-grey">
+                <td>Force Protection Inc.</td>
+                <td>Staff Instructor II</td>
+                <td class="w3-right-align">2007-2008</td>
+              </tr>
+              <tr class="w3-border-dark-grey">
+                <td>United States Air Force - Civilian</td>
+                <td>Aircraft Overhaul Mechanic</td>
+                <td class="w3-right-align">2008-Present</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <!-- Resume -->
+    <!-- Interests -->
+    <div id="interests" class="w3-container page-bottom-margin page-top-margin d-none section page">
+      <div class="w3-row w3-card-4 w3-black w3-padding w3-margin-bottom w3-border w3-round-large w3-border-dark-grey section">
+        <div class="w3-col l4 m6 s12">
+          <h2 class="w3-text-amber">My Interests include:</h2>
+          <ul class="projects-list">
+            <li>Dungeons & Dragons</li>
+            <li>Motorcycles</li>
+            <li>Star Trek</li>
+            <li>Star Wars</li>
+            <li>Computer Games</li>
+            <li>3D Printing</li>
+            <li>Photography</li>
+            <li>Photo Editing</li>
+            <li>Digital Art</li>
+            <li>3d Game Asset Modeling</li>
+            <li>Web Development</li>
+            <li>Computer Programming</li>
+            <li>Fictional Writing</li>
+            <li>Reading</li>
+          </ul>
+        </div>
+        <div class="w3-col l8 m6 s12">
+          <div class="w3-display-container w3-card-4 w3-margin w3-border w3-border-amber">
+            <img class="w3-opacity w3-hover-opacity-off interest-image" src="images/castle.png" alt="castle in the dark">
+            <div class="w3-display-middle interest-image-text">Delve into my mind!!!</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Interests -->
+    <!-- Donate -->
+    <div id="donate" class="w3-container page-bottom-margin page-top-margin w3-center d-none section page">
+      <div class="w3-card-4 w3-black w3-padding w3-margin-bottom w3-border w3-round-large w3-border-dark-grey">
+        <h2 class="w3-text-amber">Buy me a coffee!!!</h2>
+        <div class="donate-form">
+          <form class="w3-container">
+            <div class="w3-row-padding">
+              <div class="w3-col m6">
+                <label for="fname">First Name</label>
+                <input class="w3-input w3-black w3-border-dark-grey" type="text" id="fname">
+                <br>
+                <label for="lname">Last Name</label>
+                <input class="w3-input w3-black w3-border-dark-grey" type="text" id="lname">
+                <br>
+                <label for="email">Email</label>
+                <input class="w3-input w3-black w3-border-dark-grey" type="email" id="email">
+                <br>
+                <label for="date">Date:</label>
+                <input class="w3-input w3-black w3-border-dark-grey" type="date" id="date">
+                <br>
+                <label for="phonetype">Phone Type:</label>
+                <select class="w3-select w3-black w3-border-dark-grey" id="phonetype">
+                  <option>Landline</option>
+                  <option>Mobile</option>
+                  <option>Work</option>
+                </select>
+                <br>
+                <label for="phone">Phone:</label>
+                <input class="w3-input w3-black w3-border-dark-grey" type="text" id="phone" placeholder="555-867-5309" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+                <br>
+              </div>
+              <div class="w3-col m6">
+                <label for="amount">Donation Amount:</label>
+                <input class="w3-input w3-black w3-border-dark-grey" type="number" id="amount" min="0">
+                <br>
+                <label for="cc">Credit Card Number:</label>
+                <input class="w3-input w3-black w3-border-dark-grey" type="text" id="cc" minlength="15" maxlength="16">
+                <br>
+                <label for="svcode">SV Code:</label>
+                <input class="w3-input w3-black w3-border-dark-grey" type="text" id="svcode" minlength="3" maxlength="3">
+                <br>
+                <label for="expDate">Expiration Date:</label>
+                <input class="w3-input w3-black w3-border-dark-grey" type="date" id="expDate">
+                <br>
+              </div>
+            </div>
+            <div class="w3-row-padding">
+              <div class="w3-col">
+                <input class="w3-check w3-margin" type="checkbox" id="eula">
+                <label for="eula">I Agree to the Terms and Conditions in EULA</label>
+                <br>
+                <button class="w3-button w3-green w3-margin w3-round-xxlarge" type="submit" id="btnSubmit">Submit</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!-- Donate -->
+  <!-- Content -->
+  </main>
+  <!-- Footer -->
+  <footer class="w3-bottom w3-bar w3-black w3-small w3-center">
+    <span class="w3-text-amber w3-margin-right w3-mobile">&copy;2024</span>
+    <span class="w3-margin-right w3-mobile">Christopher M. Johnson</span>
+    <span class="w3-margin-right w3-mobile">Front-End Web Developer </span>
+    <span class="w3-margin-right w3-mobile">(555)867-5309</span>
+    <span class="w3-margin-right w3-mobile">1701-D Imaginary Ln, Bonaire, GA 31005</span>
+    <span class="w3-mobile">c.meyer.johnson0228@email.com</span>
+  </footer>
+  <!-- Footer -->
+  <!-- Bootstrap Javascript -->
+  <script 
+    src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" 
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" 
+    crossorigin="anonymous"></script>
+  <script 
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" 
+    crossorigin="anonymous"></script>
+  <!-- Bootstrap Javascript -->
+  <!-- Greensock Animations -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <!-- Greensock Animations -->
+  <!-- My Javascript -->
+  <script src="app.js"></script>
+  <!-- My Javascript -->
+</body>
+</html>
