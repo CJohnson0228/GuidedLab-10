@@ -18,7 +18,7 @@
   <title>C.M. Johnson</title>
 </head>
 <!-- set Home as default on page load -->
-<body onload="openPage()">
+<body>
   <!-- Background Video -->
   <div class="background-video">
     <video autoplay muted loop>
@@ -167,9 +167,9 @@
       <div class="w3-card-4 w3-black w3-padding w3-margin-bottom w3-border w3-round-large w3-border-dark-grey section">
         <h2 class="w3-text-grey">My Projects</h2>
         <ul class="projects-list">
-          <li>Arcane Arsenal</li>
-          <li>Papa's Ledger</li>
-          <li>Storyteller's Watchtower</li>
+          <li><div role="button" id="arcane-arsenal" class="modal-btn">Arcane Arsenal</div></li>
+          <li><div role="button" id="papas-ledger" class="modal-btn">Papa's Ledger</div></li>
+          <li><div role="button" id="storytellers-watchtower" class="modal-btn">Storyteller's Watchtower</div></li>
         </ul>
       </div>
       <div class="w3-card-4 w3-black w3-padding w3-border w3-round-large w3-border-dark-grey page-bottom-margin section">
@@ -371,6 +371,29 @@
       </div>
     </div>
     <!-- Donate -->
+    <!-- Project Modals -->
+     <div id="arcane-arsenal-modal" class="modal-overlay">
+      <div class="modal-container">
+        <img src="images/screenshots/arcane-arsenal.png" alt="" class="modal-image">
+        <p>An App I am developing to assist players of Dungeons and Dragons 2024</p>
+        <div role="button" id="arcane-arsenal-btn" class="close-btn">Close</div>
+      </div>
+     </div>
+     <div id="papas-ledger-modal" class="modal-overlay">
+      <div class="modal-container">
+        <img src="images/screenshots/papas-ledger.png" alt="" class="modal-image">
+        <p>An Expense tracker app that resembles a checkbook register</p>
+        <div role="button" id="papas-ledger-btn" class="close-btn">Close</div>
+      </div>
+     </div>
+     <div id="storytellers-watchtower-modal" class="modal-overlay">
+      <div class="modal-container">
+        <img src="images/screenshots/storytellers-watchtower.png" alt="" class="modal-image">
+        <p>An App I am developing to assist dungeon master's in Dungeons and Dragons 2024</p>
+        <div role="button" id="storytellers-watchtower-btn" class="close-btn">Close</div>
+      </div>
+     </div>
+    <!-- Project Modals -->
   <!-- Content -->
   </main>
   <!-- Footer -->
@@ -397,6 +420,9 @@
   <!-- Greensock Animations -->
   <!-- My Javascript -->
   <script src="app.js"></script>
+  <script>
+    window.onload=openPage
+  </script>
   <!-- My Javascript -->
 </body>
 </html>
